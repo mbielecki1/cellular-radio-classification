@@ -1,0 +1,20 @@
+# Ignore entire data directory
+data/
+
+# Ignore saved models
+models/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS files
+.DS_Store
+
+# Virtual environments and secrets
+.venv/
+venv/
+.env
