@@ -1,0 +1,23 @@
+{
+  "model": "Random Forest",
+  "feature_set": 1,
+  "params": {
+    "class_weight": null,
+    "max_depth": 30,
+    "max_features": 0.5,
+    "min_samples_leaf": 1,
+    "min_samples_split": 5,
+    "n_estimators": 200
+  },
+  "seed": 42,
+  "minimum_gcis": 50,
+  "labels": {
+    "GSM": 0,
+    "UMTS": 1,
+    "LTE": 2,
+    "NR": 3
+  },
+  "cv_macro_f1": 0.9568357787249436,
+  "cv_accuracy": 0.9685288788590114,
+  "cv_training_groups": 250000
+}
