@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This capstone project uses machine learning to predict cellular radio technology (GSM, UMTS, LTE, or NR) from a Global Cell Identifier (GCI).  The four inputs are Mobile Country Code (MCC), Mobile Network Code (MNC), Area ID, and Cell ID.  The project follows the CRISP-DM framework and uses approximately 5.5 million cellular records.  Logistic Regression, Random Forest, and XGBoost are compared to determine which model best predicts radio technology and supports a classify-or-review decision.
+This project uses machine learning to predict cellular radio technology (GSM, UMTS, LTE, or NR) from a Global Cell Identifier (GCI).  The four inputs are Mobile Country Code (MCC), Mobile Network Code (MNC), Area ID, and Cell ID.  The project follows the CRISP-DM framework and uses approximately 5.5 million cellular records.  Logistic Regression, Random Forest, and XGBoost are compared to determine which model best predicts radio technology and supports a classify-or-review decision.
 
 ## Project Objectives
 
@@ -102,6 +102,6 @@ Random Forest using only the four original cellular identifiers was selected as 
 
 The EDA identified 54,804 unique GCIs associated with multiple radio technologies.  Ambiguous records accounted for approximately 37% of test classification errors despite representing only about 2% of test records.
 
-## Limitations and Next Steps
+## Limitations
 
 The current confidence threshold is 0%, so all predictions are accepted and none are sent for review.  Although the aggregate business targets were met, the model cannot reliably resolve every ambiguous GCI.  The results measure agreement with crowdsourced labels rather than independently verified radio technologies.  Manual review savings are estimated, and geographic accuracy was not evaluated.
