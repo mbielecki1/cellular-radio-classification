@@ -1,0 +1,19 @@
+{
+  "threshold": 0.0,
+  "labels": {
+    "GSM": 0,
+    "UMTS": 1,
+    "LTE": 2,
+    "NR": 3
+  },
+  "features": [
+    "mcc",
+    "net",
+    "area",
+    "cell"
+  ],
+  "model_file": "final_model.joblib",
+  "fit_rows": 1010007,
+  "fit_groups": 1000000,
+  "validation_rows": 442684
+}
